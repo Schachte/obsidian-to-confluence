@@ -1,0 +1,423 @@
+
+.confluence-publish-modal {
+  padding: 20px;
+}
+
+.confluence-publish-modal h2 {
+  margin-bottom: 1em;
+  font-size: 1.5em;
+  font-weight: 600;
+}
+
+.confluence-publish-modal p {
+  margin-bottom: 1.5em;
+  color: var(--text-normal);
+}
+
+.modal-button-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.modal-button-container button {
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.modal-button-container button:hover {
+  opacity: 0.9;
+}
+
+.modal-button-container button.mod-cta {
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  font-weight: 500;
+}
+
+.confluence-publish-instructions,
+.confluence-publish-tips {
+  background-color: var(--background-secondary);
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.confluence-publish-instructions ul {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.confluence-publish-instructions li {
+  margin: 5px 0;
+  list-style-type: disc;
+}
+
+.confluence-publish-tips p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.confluence-publish-success {
+  color: var(--text-success);
+  background-color: var(--background-modifier-success);
+  padding: 10px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.confluence-publish-error {
+  color: var(--text-error);
+  background-color: var(--background-modifier-error);
+  padding: 10px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.confluence-publish-ribbon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #5c6370;
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: #abb2bf;
+}
+
+.token.namespace {
+  opacity: 0.7;
+}
+
+.token.property,
+.token.tag,
+.token.constant,
+.token.symbol,
+.token.deleted {
+  color: #e06c75;
+}
+
+.token.boolean,
+.token.number {
+  color: #d19a66;
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+  color: #98c379;
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string,
+.token.variable {
+  color: #56b6c2;
+}
+
+.token.atrule,
+.token.attr-value,
+.token.function,
+.token.class-name {
+  color: #e6c07b;
+}
+
+.token.keyword {
+  color: #c678dd;
+}
+
+.token.regex,
+.token.important {
+  color: #e06c75;
+}
+
+.token.important,
+.token.bold {
+  font-weight: bold;
+}
+
+.token.italic {
+  font-style: italic;
+}
+
+.token.entity {
+  cursor: help;
+}
+
+pre[class*="language-"] {
+  background: #282c34;
+  color: #abb2bf;
+  font-family: 'Fira Code', 'Consolas', Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+  text-align: left;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  word-wrap: normal;
+  line-height: 1.5;
+  tab-size: 4;
+  hyphens: none;
+  padding: 1em;
+  margin: 0.5em 0;
+  overflow: auto;
+  border-radius: 0.3em;
+}
+
+code[class*="language-"],
+pre[class*="language-"] {
+  background: #282c34;
+  color: #abb2bf;
+}
+
+:not(pre) > code[class*="language-"] {
+  padding: 0.1em 0.3em;
+  border-radius: 0.3em;
+  white-space: normal;
+  background: #282c34;
+  color: #abb2bf;
+}
+
+.language-css .token.string,
+.language-scss .token.string,
+.style .token.string,
+.token.url {
+  color: #56b6c2;
+}
+
+.language-javascript .token.parameter,
+.language-typescript .token.parameter,
+.language-jsx .token.parameter,
+.language-tsx .token.parameter {
+  color: #abb2bf;
+}
+
+.language-javascript .token.template-string,
+.language-typescript .token.template-string,
+.language-jsx .token.template-string,
+.language-tsx .token.template-string {
+  color: #98c379;
+}
+
+.language-html .token.tag,
+.language-xml .token.tag,
+.language-jsx .token.tag,
+.language-tsx .token.tag {
+  color: #e06c75;
+}
+
+.language-html .token.attr-name,
+.language-xml .token.attr-name,
+.language-jsx .token.attr-name,
+.language-tsx .token.attr-name {
+  color: #d19a66;
+}
+
+.language-html .token.attr-value,
+.language-xml .token.attr-value,
+.language-jsx .token.attr-value,
+.language-tsx .token.attr-value {
+  color: #98c379;
+}
+
+.language-css .token.selector,
+.language-scss .token.selector {
+  color: #e06c75;
+}
+
+.language-css .token.property,
+.language-scss .token.property {
+  color: #56b6c2;
+}
+
+.language-css .token.function,
+.language-scss .token.function {
+  color: #e6c07b;
+}
+
+.language-python .token.decorator,
+.language-python .token.class-name {
+  color: #e6c07b;
+}
+
+.language-python .token.builtin {
+  color: #56b6c2;
+}
+
+.language-java .token.class-name,
+.language-csharp .token.class-name,
+.language-cpp .token.class-name {
+  color: #e6c07b;
+}
+
+.language-sql .token.keyword {
+  color: #c678dd;
+  text-transform: uppercase;
+}
+
+.language-sql .token.function {
+  color: #e6c07b;
+}
+
+.language-bash .token.function,
+.language-shell .token.function,
+.language-sh .token.function {
+  color: #98c379;
+}
+
+.language-bash .token.variable,
+.language-shell .token.variable,
+.language-sh .token.variable {
+  color: #e06c75;
+}
+
+.language-json .token.property {
+  color: #e06c75;
+}
+
+.language-yaml .token.key,
+.language-yml .token.key {
+  color: #e06c75;
+}
+
+.line-numbers .line-numbers-rows {
+  border-right: 1px solid #3e4451;
+}
+
+.line-numbers-rows > span:before {
+  color: #5c6370;
+}
+
+pre[class*="language-"]::-moz-selection,
+pre[class*="language-"] ::-moz-selection,
+code[class*="language-"]::-moz-selection,
+code[class*="language-"] ::-moz-selection {
+  background: #3e4451;
+}
+
+pre[class*="language-"]::selection,
+pre[class*="language-"] ::selection,
+code[class*="language-"]::selection,
+code[class*="language-"] ::selection {
+  background: #3e4451;
+}
+
+.confluence-publish-loading {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--background-modifier-border);
+  border-top-color: var(--interactive-accent);
+  border-radius: 50%;
+  animation: confluence-spin 1s linear infinite;
+}
+
+@keyframes confluence-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.confluence-publish-progress {
+  width: 100%;
+  height: 4px;
+  background-color: var(--background-modifier-border);
+  border-radius: 2px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.confluence-publish-progress-bar {
+  height: 100%;
+  background-color: var(--interactive-accent);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.confluence-publish-batch {
+  background-color: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 15px;
+  margin: 10px 0;
+}
+
+.confluence-publish-batch-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.confluence-publish-batch-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  margin: 5px 0;
+  background-color: var(--background-primary);
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.confluence-publish-batch-item:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.confluence-publish-batch-item-name {
+  flex: 1;
+  font-size: 14px;
+}
+
+.confluence-publish-batch-item-status {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-weight: 500;
+}
+
+.confluence-publish-batch-item-status.pending {
+  background-color: var(--background-modifier-border);
+  color: var(--text-muted);
+}
+
+.confluence-publish-batch-item-status.publishing {
+  background-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.confluence-publish-batch-item-status.success {
+  background-color: var(--background-modifier-success);
+  color: var(--text-success);
+}
+
+.confluence-publish-batch-item-status.error {
+  background-color: var(--background-modifier-error);
+  color: var(--text-error);
+}
+
+.setting-item-heading h3 {
+  font-size: 1.1em;
+  font-weight: 600;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  padding-bottom: 0.5em;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
